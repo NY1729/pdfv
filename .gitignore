@@ -1,0 +1,10 @@
+# ビルド成果物
+gui/build/
+.DS_Store
+*.pdf
+
+# ローカル専用 (Git 管理の対象外)
+/terminal/
+/core/
+/tests/
+/build.sh
